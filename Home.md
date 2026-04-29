@@ -1,5 +1,3 @@
-# Regresní analýza
-
 Vítejte v dokumentaci aplikace **Regresní analýza**.
 
 ---
