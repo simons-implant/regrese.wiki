@@ -1,4 +1,4 @@
 # Vložení dat
 
 
-# Vyhodnocení dat a graf
+# Vyhodnocení dat
