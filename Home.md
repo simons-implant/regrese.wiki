@@ -1,2 +1,1 @@
-- [Návod k použití](Návod-k-použití)
-- [Metody a algoritmy](Metody-a-algoritmy)
+
